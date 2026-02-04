@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import omd from '../assets/OMDSocial Media.png';
 
 export default function Profile() {
+    const [likes, setLikes] = useState(0);
+
     return (
         <div style={{ padding: '20px', textAlign: 'center' }}>
             <img
@@ -25,8 +27,10 @@ I've also:
 Through ColorStack and the HeadStarter Fellowship, I've connected with a community of builders and collaborated on AI-powered projects using OpenAI, Stripe, and Next.js.
 
 I'm currently seeking full-time Software Engineer roles starting May/June 2026. I'm excited to bring my full-stack development skills, entrepreneurial mindset, and passion for impactful technology to a team building products that matter.
-
-Let's connect — I'm always open to conversations about tech, startups, and opportunities to create something meaningful together.</p>
+</p>
+            <button onClick={() => setLikes(likes + 1)} style={{ marginTop: '20px', padding: '10px 20px', fontSize: '16px', cursor: 'pointer' }}>
+                {likes} {likes === 1 ? 'Like' : 'Likes'}
+            </button>
         </div>
     );
 }
