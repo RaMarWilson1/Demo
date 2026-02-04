@@ -1,10 +1,11 @@
 import React from 'react';
+import omd from '../assets/OMDSocial Media.png';
 
 export default function Profile() {
     return (
         <div style={{ padding: '20px', textAlign: 'center' }}>
             <img
-                src="https://via.placeholder.com/150"
+                src={omd}
                 alt="Profile"
                 style={{ width: '150px', height: '150px', borderRadius: '50%' }}
             />
